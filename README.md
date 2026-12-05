@@ -1,10 +1,10 @@
 # CodeSync Pro ⚡
 
 <p align="center">
-  <img src="assets/logo.png" alt="CodeSync Pro Official Emblem" width="160" height="160" />
+  <img src="assets/logo.png" alt="CodeSync Pro Logo" width="160" height="160" />
 </p>
 
-<h1 align="center">CodeSync Pro ⚡</h1>
+<h1 align="center">CodeSync Pro</h1>
 
 <p align="center">
   <strong>The All-in-One Competitive Programming Workstation & Automated GitHub Synchronization Engine</strong><br>
@@ -12,14 +12,14 @@
 </p>
 
 <p align="center">
-  <a href="https://developer.chrome.com/docs/extensions/mv3/intro/"><img src="https://img.shields.io/badge/Manifest-V3-2f81f7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Manifest V3" /></a>
-  <a href="https://github.com/Pri8899/CodeSync-Pro-Extension/releases/tag/v5.0.0"><img src="https://img.shields.io/badge/Version-v5.0.0-3b82f6?style=for-the-badge" alt="Version v5.0.0" /></a>
-  <a href="https://www.google.com/chrome/"><img src="https://img.shields.io/badge/Chrome-110%2B-4285f4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Google Chrome" /></a>
-  <a href="https://www.microsoft.com/edge"><img src="https://img.shields.io/badge/Edge-110%2B-0078d7?style=for-the-badge&logo=microsoft-edge&logoColor=white" alt="Microsoft Edge" /></a>
+  <a href="https://developer.chrome.com/docs/extensions/mv3/intro/"><img src="https://img.shields.io/badge/Manifest-V3-27272a?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Manifest V3" /></a>
+  <a href="https://github.com/Pri8899/CodeSync-Pro-Extension/releases/tag/v5.1.0"><img src="https://img.shields.io/badge/Version-v5.1.0-18181b?style=for-the-badge" alt="Version v5.1.0" /></a>
+  <a href="https://www.google.com/chrome/"><img src="https://img.shields.io/badge/Chrome-110%2B-3f3f46?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Google Chrome" /></a>
+  <a href="https://www.microsoft.com/edge"><img src="https://img.shields.io/badge/Edge-110%2B-3f3f46?style=for-the-badge&logo=microsoft-edge&logoColor=white" alt="Microsoft Edge" /></a>
   <a href="https://brave.com/"><img src="https://img.shields.io/badge/Brave-Supported-fb542b?style=for-the-badge&logo=brave&logoColor=white" alt="Brave Browser" /></a>
-  <a href="https://microsoft.github.io/monaco-editor/"><img src="https://img.shields.io/badge/Editor-Monaco%20(VS%20Code)-0ea5e9?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="Monaco Editor" /></a>
-  <a href="https://github.com"><img src="https://img.shields.io/badge/Sync-CF%20%7C%20AC%20%7C%20CSES%20%7C%20LC%20%7C%20TP-2f81f7?style=for-the-badge&logo=github&logoColor=white" alt="Platforms" /></a>
-  <a href="#license"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="License MIT" /></a>
+  <a href="https://microsoft.github.io/monaco-editor/"><img src="https://img.shields.io/badge/Editor-Monaco%20(VS%20Code)-27272a?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="Monaco Editor" /></a>
+  <a href="https://github.com"><img src="https://img.shields.io/badge/Sync-CF%20%7C%20AC%20%7C%20CSES%20%7C%20LC%20%7C%20TP-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Platforms" /></a>
+  <a href="#license"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge" alt="License MIT" /></a>
 </p>
 
 ---
@@ -27,6 +27,7 @@
 ## 📖 Table of Contents
 
 - [🌟 Overview](#-overview)
+- [🎨 What's New in v5.1.0](#-whats-new-in-v510)
 - [🚀 What's New in v5.0.0](#-whats-new-in-v500)
 - [🚀 What's New in v4.5.0](#-whats-new-in-v450)
 - [🚀 What's New in v4.4.0](#-whats-new-in-v440)
@@ -38,9 +39,11 @@
     - [C. Editor Standards & Toolbar (`ide_toolbar_controls.png`)](#c-editor-standards--toolbar-ide_toolbar_controlspng)
     - [D. Compiler Standards & Multi-Language Selector (`ide_language_selector_dropdown.png`)](#d-compiler-standards--multi-language-selector-ide_language_selector_dropdownpng)
     - [E. Authentic VS Code Monaco Experience (`ide_monaco_editor.png`)](#e-authentic-vs-code-monaco-experience-ide_monaco_editorpng)
-    - [F. LeetCode-Style Problem Statement Viewer (`ide_problem_statement_viewer.png`)](#f-leetcode-style-problem-statement-viewer-ide_problem_statement_viewerpng)
+    - [F. Problem Statement Viewer (`ide_problem_statement_viewer.png`)](#f-problem-statement-viewer-ide_problem_statement_viewerpng)
     - [G. Problem Panel in Standalone Scratchpad Mode (`ide_problem_panel_standalone.png`)](#g-problem-panel-in-standalone-scratchpad-mode-ide_problem_panel_standalonepng)
-    - [H. CPH Multi-Testcase Runner & Accepted Banner (`ide_testcase_accepted_verdict.png`)](#h-cph-multi-testcase-runner--accepted-banner-ide_testcase_accepted_verdictpng)
+    - [H. CPH Multi-Testcase Runner & Verdict Cards (`ide_testcase_accepted_verdict.png`)](#h-cph-multi-testcase-runner--verdict-cards-ide_testcase_accepted_verdictpng)
+    - [I. Differential Stress Tester & Counterexample Catcher (`ide_stress_tester.png`)](#i-differential-stress-tester--counterexample-catcher-ide_stress_testerpng)
+    - [J. Compact Browser Side Panel (`sidepanel_compact_workspace.png`)](#j-compact-browser-side-panel-sidepanel_compact_workspacepng)
   - [2. Animated Multi-Platform Portfolio Engine & Profile Suite](#2-animated-multi-platform-portfolio-engine--profile-suite)
     - [A. Dynamic GitHub Stats Card (`assets/codesync-stats.svg`)](#a-dynamic-github-stats-card-assetscodesync-statssvg)
     - [B. 1000px Platform & Category Overview Dashboard (`assets/overview.svg`)](#b-1000px-platform--category-overview-dashboard-assetsoverviewsvg)
@@ -51,15 +54,18 @@
     - [B. Honest Streak & Platform Solves Donut (`popup_streak_and_donut.png`)](#b-honest-streak--platform-solves-donut-popup_streak_and_donutpng)
     - [C. 30-Day Activity Graph & Quick Metrics (`popup_activity_graph_metrics.png`)](#c-30-day-activity-graph--quick-metrics-popup_activity_graph_metricspng)
     - [D. Smart Sync Multi-Platform Center (`popup_smart_sync_center.png`)](#d-smart-sync-multi-platform-center-popup_smart_sync_centerpng)
+    - [E. Profile README Stats Card Modal (`popup_stats_card_modal.png`)](#e-profile-readme-stats-card-modal-popup_stats_card_modalpng)
   - [4. Global Contest Hub & Codeforces Upsolve Radar](#4-global-contest-hub--codeforces-upsolve-radar)
     - [A. Global Contest Hub Schedule (`contest_hub_global_schedule.png`)](#a-global-contest-hub-schedule-contest_hub_global_schedulepng)
     - [B. Codeforces Upsolve Radar (`upsolve_radar_challenges.png`)](#b-codeforces-upsolve-radar-upsolve_radar_challengespng)
   - [5. Extension Settings & Customization Studio](#5-extension-settings--customization-studio)
     - [A. GitHub Repository Integration (`settings_github_integration.png`)](#a-github-repository-integration-settings_github_integrationpng)
-    - [B. Editor Preferences & Themes (`settings_preferences.png`)](#b-editor-preferences--themes-settings_preferencespng)
-    - [C. Starter Templates & Boilerplates (`settings_starter_templates.png`)](#c-starter-templates--boilerplates-settings_starter_templatespng)
-    - [D. Remote Code Execution Engine (`settings_code_execution.png`)](#d-remote-code-execution-engine-settings_code_executionpng)
-    - [E. Contest Hub Platform Filters (`settings_contest_hub_filters.png`)](#e-contest-hub-platform-filters-settings_contest_hub_filterspng)
+    - [B. Appearance & Color Studio (`settings_appearance_studio.png`)](#b-appearance--color-studio-settings_appearance_studiopng)
+    - [C. Live Stats Card & Portfolio Preview (`settings_stats_card_preview.png`)](#c-live-stats-card--portfolio-preview-settings_stats_card_previewpng)
+    - [D. Editor Preferences & Themes (`settings_preferences.png`)](#d-editor-preferences--themes-settings_preferencespng)
+    - [E. Starter Templates & Boilerplates (`settings_starter_templates.png`)](#e-starter-templates--boilerplates-settings_starter_templatespng)
+    - [F. Remote Code Execution Engine (`settings_code_execution.png`)](#f-remote-code-execution-engine-settings_code_executionpng)
+    - [G. Contest Hub Platform Filters (`settings_contest_hub_filters.png`)](#g-contest-hub-platform-filters-settings_contest_hub_filterspng)
   - [6. Automated GitHub Synchronization Hierarchy](#6-automated-github-synchronization-hierarchy)
     - [A. Repository Root Directory Architecture (`github_repo_structure.png`)](#a-repository-root-directory-architecture-github_repo_structurepng)
     - [B. Codeforces Division Hierarchy (`github_codeforces_divisions.png`)](#b-codeforces-division-hierarchy-github_codeforces_divisionspng)
@@ -121,6 +127,24 @@ CodeSync Pro bridges this entire workflow into a cohesive, high-performance work
 │  • Automatic division & category archiving across CF, CSES, AtCoder, LeetCode, Toph  │
 └────────────────────────────────────────────────────────────────────────────────────────┘
 ```
+
+---
+
+## 🎨 What's New in v5.1.0
+
+### 1. Official New Branding & Natural Matte Studio UI
+- **Unified Brand Logo Everywhere:** Introduced the new official CodeSync Pro emblem across browser toolbar icons (`16px`–`128px`), desktop notifications, extension headers (Popup, Settings, IDE, Side Panel, Contest Hub), repository branding, and generated GitHub Profile SVG stats cards.
+- **Natural Matte Redesign (`Obsidian Matte`):** Replaced heavy neon-blue tints with a calm, high-contrast matte graphite interface across all extension windows and in-page judge widgets.
+
+### 2. Appearance & Color Studio (Extension UI + All Stats Cards)
+- **Live Theme Presets & Custom Palette:** Choose from curated themes (**Obsidian Matte**, **Warm Charcoal**, **Terminal Pine**, **Nord Slate**, **Paper Daylight**, and **Classic Midnight**) or pick custom Background, Surface, Border, Text, and Accent colors that apply live across every extension view and in-page judge button/banner.
+- **Independent Stats & Metric Color Customizer:** Customize **Total Solved**, **Current Streak**, **AC Accuracy**, and **Submissions** highlight colors — plus standalone or UI-linked GitHub card surfaces — while keeping platform identity and division/difficulty/category sector colors constant and readable.
+- **Selectable Visual Finish & SVG Motion Styles:** Switch between clean matte static styling, subtle status dot pulse, or full kinetic shimmer on your GitHub Profile SVG cards, with full live preview for the Workstation Card, Overview Breakdown, and all 5 clickable Profile Cards inside both the popup modal and Settings.
+
+### 3. CSES Direct Upload, Profile Linking, Clean Defaults & Analytics Fixes
+- **Reliable CSES Task Upload & Auto-Sync:** Enhanced direct solution submission from the CodeSync IDE to CSES with automatic file attachment, compiler selection, live pending-verdict tracking, accurate runtime/timestamp capture, and clickable CSES numeric profile URLs.
+- **Accurate Codeforces Division Breakdown & Global Streaks:** Enforced strict contest division matching (`Div. 1–4` and `Others`) and resolved popup analytics/timezone edge cases cleanly.
+- **Zero-Preload Default State & Safe Toph Attribution:** Fresh installs guarantee completely empty default handles, usernames, repositories, and tokens, with strict Toph handle protection so problem-author or competitor links never populate settings automatically.
 
 ---
 
@@ -207,35 +231,35 @@ Every single screenshot asset in this project represents an authentic, real-worl
 
 | Asset Filename | Visual Name / Title | Description & Context |
 | :--- | :--- | :--- |
-| `assets/logo.png` | **Official Glowing Emblem** | Circular high-resolution emblem with electric neon accents and multi-platform judge integration. |
-| `assets/logos/AC.png` | **AtCoder Logo Asset** | High-resolution optimized platform logo for AtCoder. |
-| `assets/logos/CF.png` | **Codeforces Logo Asset** | High-resolution optimized platform logo for Codeforces. |
-| `assets/logos/CSES.png` | **CSES Logo Asset** | High-resolution optimized platform logo for CSES. |
-| `assets/logos/LC.png` | **LeetCode Logo Asset** | High-resolution optimized platform logo for LeetCode. |
-| `assets/logos/Toph.png` | **Toph Logo Asset** | High-resolution optimized platform logo for Toph. |
-| `assets/ide_full_workspace.png` | **Full Monaco CP Workstation** | Panoramic 3-column competitive programming studio. |
-| `assets/ide_action_buttons.png` | **IDE Primary Action Controls** | Tactile Compile, Test (Run), and Submit control group. |
-| `assets/ide_toolbar_controls.png` | **IDE Standards & Toolbar** | Language standard, Monaco theme, Format, and Snippet selectors. |
-| `assets/ide_language_selector_dropdown.png` | **Multi-Language Selector Dropdown** | Dropdown menu displaying all 11 native compiler standards (C++23/20/17, Python 3.13/3.12, Java 21/17, Rust 1.85, Go 1.23, JS Node 22, Kotlin 2.1, C# .NET 8). |
-| `assets/ide_monaco_editor.png` | **Monaco Code Editor Panel** | Authentic VS Code Dark+ engine with full AST syntax colors. |
-| `assets/ide_problem_statement_viewer.png` | **Problem Statement Viewer** | LeetCode-style problem layout with difficulty pill and styled examples. |
-| `assets/ide_problem_panel_standalone.png` | **Problem Panel Standalone Mode** | Clean scratchpad interface with instant jump links to 5 judges. |
-| `assets/ide_testcase_accepted_verdict.png`| **CPH Testcase Accepted Verdict** | Celebratory Accepted banner and multi-testcase runner cards. |
-| `assets/popup_navigation_buttons.png` | **Popup Quick Navigation** | Topbar navigation pills for IDE and Contest Hub. |
-| `assets/popup_streak_and_donut.png` | **Honest Streak & Solves Donut** | 7-day momentum row with honest checks/crosses and cumulative solves donut. |
-| `assets/popup_activity_graph_metrics.png`| **30-Day Activity Graph & Metrics** | Dual-series SVG line chart and live stats cards. |
-| `assets/popup_smart_sync_center.png` | **Smart Sync Multi-Platform Center**| Unsynced submission scanner and 1-click GitHub commit dispatcher. |
-| `assets/contest_hub_global_schedule.png` | **Global Contest Hub Schedule** | Universal calendar with 31+ competitions and platform filter pills. |
-| `assets/upsolve_radar_challenges.png` | **Codeforces Upsolve Radar** | Unsolved contest problems grid with 1-click IDE bridge. |
-| `assets/settings_github_integration.png` | **GitHub Repository Integration** | Personal Access Token manager, repository auto-creator, and test ping. |
-| `assets/settings_preferences.png` | **Editor Preferences & Themes** | Global editor theme, font size slider, Vim mode, and audio toggles. |
-| `assets/settings_starter_templates.png` | **Starter Templates & Boilerplates**| Pre-configured CP templates for C++, Python, and Java. |
-| `assets/settings_code_execution.png` | **Remote Code Execution Engine** | Paiza.IO remote compilation sandbox and timeout configuration. |
-| `assets/settings_contest_hub_filters.png`| **Contest Hub Platform Filters** | Multi-platform checkboxes, CLIST integration, and reminder toggles. |
-| `assets/github_repo_structure.png` | **GitHub Repository Root Hierarchy**| Structured portfolio showing AtCoder, Codeforces, CSES, LeetCode, and Toph folders. |
-| `assets/github_codeforces_divisions.png`| **Codeforces Division Hierarchy** | Auto-categorized Div. 1, Div. 2, Div. 3, Div. 4, and Others folders. |
-| `assets/github_synced_problem_folder.png`| **Synced Problem Directory** | Individual challenge directory with source code and auto-generated README. |
-| `assets/stats_card_demo.svg` | **Dynamic Stats Card Demo** | High-resolution animated profile card demonstrating laser sweep and streak flame. |
+| `assets/logo.png` | **Official CodeSync Pro Emblem** | High-resolution squircle emblem uniting GitHub synchronization with Codeforces, AtCoder, CSES, LeetCode, and Toph. |
+| `assets/ide_full_workspace.png` | **Full Monaco CP Workstation** | Panoramic 3-column competitive programming studio in default Obsidian Matte. |
+| `assets/ide_action_buttons.png` | **IDE Primary Action Controls** | Tactile Compile, Test (Run), Submit, and Verdict pill controls. |
+| `assets/ide_toolbar_controls.png` | **IDE Standards & Toolbar** | Language standard, Monaco theme, Format, Snippets, and Sound selectors. |
+| `assets/ide_language_selector_dropdown.png` | **Multi-Language Selector Dropdown** | Dropdown displaying all 12 built-in compiler presets (C++23/20/17, C, Python 3.13/3.12, Java, Rust, Go, JS, Kotlin, C#). |
+| `assets/ide_monaco_editor.png` | **Monaco Code Editor Panel** | Authentic VS Code engine with token colors, folding, and status telemetry. |
+| `assets/ide_problem_statement_viewer.png` | **Problem Statement Viewer** | Clean problem layout with platform/rating/limit pills and formatted constraints. |
+| `assets/ide_problem_panel_standalone.png` | **Problem Panel Standalone Mode** | Clean scratchpad interface with instant quick-launch buttons for judges. |
+| `assets/ide_testcase_accepted_verdict.png` | **CPH Multi-Testcase Accepted View** | Expandable testcase cards with runtime telemetry and verified Passed output blocks. |
+| `assets/ide_stress_tester.png` | **Differential Stress Tester** | In-IDE brute-force vs solution stress runner catching counterexamples. |
+| `assets/sidepanel_compact_workspace.png` | **Compact Side Panel Workstation** | Side-by-side browser Side Panel editor + testcase runner docked to problem tabs. |
+| `assets/popup_navigation_buttons.png` | **Popup Quick Navigation** | Header branding, appearance studio shortcut, and navigation pills (`IDE`, `CONTESTS`, `STATS CARD`). |
+| `assets/popup_streak_and_donut.png` | **Honest Streak & Solves Donut** | 7-day honest checkmark/cross momentum row and cumulative multi-platform solves donut. |
+| `assets/popup_activity_graph_metrics.png` | **30-Day Activity Graph & Metrics** | Dual-series AC vs Failed line chart and live summary cards. |
+| `assets/popup_smart_sync_center.png` | **Smart Sync Multi-Platform Center** | Unsynced submission scanner across all 5 judges and 1-click GitHub dispatcher. |
+| `assets/popup_stats_card_modal.png` | **Profile README Stats Card Modal** | Interactive preview of Workstation Card, Overview Bar, and 5 clickable Profile Cards with embed snippet copy. |
+| `assets/contest_hub_global_schedule.png` | **Global Contest Hub Schedule** | Unified multi-platform calendar with live countdowns, search, and calendar exports. |
+| `assets/upsolve_radar_challenges.png` | **Codeforces Upsolve Radar** | Unsolved contest challenges grid with rating badges, verdict tags, and 1-click IDE launcher. |
+| `assets/settings_github_integration.png` | **GitHub Repository Integration** | Clean default empty credential fields, repo auto-creator, and connection validator. |
+| `assets/settings_appearance_studio.png` | **Appearance & Color Studio** | 6 curated theme presets (`Obsidian Matte` default), live UI palette pickers, and customizable stats colors. |
+| `assets/settings_stats_card_preview.png` | **Live Portfolio & Stats Card Preview** | Full Vector Portfolio suite preview (`codesync-stats.svg`, `overview.svg`, 5 profile cards) & embed snippets. |
+| `assets/settings_preferences.png` | **Editor Preferences & Themes** | Default editor theme, language standard, font size slider, Vim keybindings, and sound toggles. |
+| `assets/settings_starter_templates.png` | **Starter Templates & Boilerplates** | Pre-configured C++, Python, and Java starter templates with custom template modal. |
+| `assets/settings_code_execution.png` | **Remote Code Execution Engine** | Paiza.IO / Piston / Judge0 runner selector and execution timeout configuration. |
+| `assets/settings_contest_hub_filters.png` | **Contest Hub Platform Filters** | Platform checkboxes, optional CLIST API integration, and reminder lead time. |
+| `assets/github_repo_structure.png` | **GitHub Repository Root Hierarchy** | Structured portfolio repository showing `CSES/`, `Codeforces/`, `LeetCode/`, `assets/`, and live `README.md`. |
+| `assets/github_codeforces_divisions.png` | **Codeforces Division Hierarchy** | Auto-categorized `Div. 1`, `Div. 2`, `Div. 3`, `Div. 4`, and `Others` folders. |
+| `assets/github_synced_problem_folder.png` | **Synced Problem Directory** | Individual synced directory with formatted solution file and structured `README.md`. |
+| `assets/stats_card_demo.svg` | **Dynamic Stats Card Demo** | Live vector SVG card generated directly from the v5.1.0 Obsidian Matte engine. |
 
 ---
 
@@ -321,16 +345,15 @@ Experience the exact editing feel of desktop Visual Studio Code inside your brow
 
 ---
 
-#### F. LeetCode-Style Problem Statement Viewer (`ide_problem_statement_viewer.png`)
+#### F. Problem Statement Viewer (`ide_problem_statement_viewer.png`)
 
 <p align="center">
-  <img src="assets/ide_problem_statement_viewer.png" alt="LeetCode-Style Problem Statement Viewer" width="90%" />
+  <img src="assets/ide_problem_statement_viewer.png" alt="Problem Statement Viewer" width="48%" />
 </p>
 
-Extracted problem statements are rendered with clean modern typography:
-- **Structured Title & Badges:** Problem header displaying title and difficulty pill (`Difficulty: Easy` in emerald, `Medium` in amber, `Hard` in ruby).
-- **Formatted Description:** Formatted Markdown paragraphs with inline code highlights and mathematical expressions.
-- **Interactive Example Cards:** Distinct input, output, and explanation cards styled with crisp monospaced code blocks.
+Extracted problem statements are rendered in clean matte typography:
+- **Structured Title & Metadata:** Problem header displaying judge pill, rating/difficulty badge, time & memory limits, and direct original link.
+- **Formatted Description & Constraints:** Clean HTML/LaTeX typography for variables, constraints, and inline code blocks.
 
 ---
 
@@ -342,21 +365,44 @@ Extracted problem statements are rendered with clean modern typography:
 
 When launched independently without an active problem tab:
 - **No Problem Active State:** Clear guidance explaining how to link active judge tabs.
-- **Quick Jump Buttons:** One-click launcher buttons to open problem sets for **Codeforces**, **AtCoder**, **CSES**, **LeetCode**, and **Toph** in new tabs.
-- **Auto-Sync Listener:** Automatically detects problem tab navigation and prompts for instant statement extraction.
+- **Quick Jump Buttons:** One-click launcher buttons to open problem sets for **Codeforces**, **AtCoder**, and **CSES** directly from the panel.
+- **Auto-Sync Listener:** Automatically detects problem tab navigation for instant statement & testcase extraction.
 
 ---
 
-#### H. CPH Multi-Testcase Runner & Accepted Banner (`ide_testcase_accepted_verdict.png`)
+#### H. CPH Multi-Testcase Runner & Verdict Cards (`ide_testcase_accepted_verdict.png`)
 
 <p align="center">
-  <img src="assets/ide_testcase_accepted_verdict.png" alt="CPH Multi-Testcase Runner & Accepted Banner" width="55%" />
+  <img src="assets/ide_testcase_accepted_verdict.png" alt="CPH Multi-Testcase Runner & Accepted Verdict" width="48%" />
 </p>
 
 Comprehensive local testing engine inspired by Competitive Programming Helper (CPH):
-- **TESTCASE ACCEPTED 🎉 Banner:** Radiant green banner confirming that code output matches expected results exactly.
-- **Individual Test Cards:** Expandable testcase cards with Input, Expected Output, and Actual Output textareas.
-- **Independent Controls:** Individual `▶ Run` and `✕ Remove` buttons per testcase, plus global `+ Add Testcase` and `Clear Verdicts`.
+- **Overall & Per-Test Verdicts:** Displays real-time pass ratio (`2 / 2 passed`), individual execution times (`29ms`), and green **Received Output** verification blocks.
+- **Individual Test Cards:** Expandable testcase cards with editable Input, Expected Output, and Received Output textareas plus copy controls.
+- **Independent Controls:** Individual `▶` Run and Delete buttons per testcase, plus `+ New Testcase`, `Run All`, and Clear controls.
+
+---
+
+#### I. Differential Stress Tester & Counterexample Catcher (`ide_stress_tester.png`)
+
+<p align="center">
+  <img src="assets/ide_stress_tester.png" alt="Differential Stress Tester" width="48%" />
+</p>
+
+Built-in differential fuzzing engine comparing your fast solution against a guaranteed-correct brute-force oracle:
+- **Brute-Force, Generator & Runner Sub-tabs:** Includes starter generator presets, 0ms sandboxed JavaScript generation, and C++/Python generator support.
+- **Counterexample Diagnostics:** Immediately stops on mismatch (`Wrong Output on Test #17`) and displays failing Input, Your Output, and Brute-Force Expected side-by-side.
+
+---
+
+#### J. Compact Browser Side Panel (`sidepanel_compact_workspace.png`)
+
+<p align="center">
+  <img src="assets/sidepanel_compact_workspace.png" alt="Compact Browser Side Panel" width="45%" />
+</p>
+
+Solve directly beside any problem tab in Chrome/Brave's native Side Panel:
+- **Docked Monaco Editor & CPH Runner:** Automatically binds to the active judge tab with multi-language selection, local testcase execution, 1-click judge submission, and instant pop-out (`↗`) to full-screen IDE.
 
 ---
 
@@ -450,13 +496,25 @@ Deep historical analytics at a glance:
 #### D. Smart Sync Multi-Platform Center (`popup_smart_sync_center.png`)
 
 <p align="center">
-  <img src="assets/popup_smart_sync_center.png" alt="Smart Sync Multi-Platform Center" width="65%" />
+  <img src="assets/popup_smart_sync_center.png" alt="Smart Sync Multi-Platform Center" width="55%" />
 </p>
 
 Automated detection and synchronization of un-archived submissions:
 - **🔍 Scan Unsynced:** Automatically queries Codeforces, AtCoder, CSES, LeetCode, and Toph APIs to identify solutions not yet synced to GitHub.
 - **Platform Status Rows:** Real-time sync health for all 5 supported judges.
 - **⚡ Sync Unsynced Solutions:** One-click bulk sync that fetches source code and generates structured GitHub repository commits.
+
+---
+
+#### E. Profile README Stats Card Modal (`popup_stats_card_modal.png`)
+
+<p align="center">
+  <img src="assets/popup_stats_card_modal.png" alt="Profile README Stats Card Modal" width="55%" />
+</p>
+
+Inspect and push your live vector portfolio directly from the popup:
+- **Unified Live Preview:** Renders `codesync-stats.svg`, `overview.svg`, and all 5 clickable platform profile cards together using your active Appearance Studio theme.
+- **Centered HTML & Markdown Snippets:** Toggle between Centered HTML and Markdown embed code, copy with 1 click, or trigger **🚀 Push Card to GitHub** immediately.
 
 ---
 
@@ -494,7 +552,7 @@ Intelligent upsolving engine tailored for competitive growth:
 
 ### 5. Extension Settings & Customization Studio
 
-Customize every aspect of your coding and synchronization experience via the glassmorphic Settings page.
+Customize every aspect of your coding aesthetic, portfolio cards, handles, and synchronization workflow via the Obsidian Matte Settings workspace. All account handles, repository names, and Personal Access Tokens default cleanly to blank on fresh install.
 
 #### A. GitHub Repository Integration (`settings_github_integration.png`)
 
@@ -503,14 +561,38 @@ Customize every aspect of your coding and synchronization experience via the gla
 </p>
 
 Seamless GitHub portfolio synchronization setup:
-- **Username & Repository Name:** Link an existing repository or click **✨ Create** to automatically provision a new repository on your GitHub account.
+- **Username & Repository Name:** Clean default empty fields ready to link an existing repository or click **Create Repo** to automatically provision a new repository.
 - **Privacy Toggle:** Option to make created repositories private or public.
-- **Personal Access Token:** Secure token input with `repo` scope requirement and eye toggle for visibility.
-- **💾 Save & Test Connection:** Validates credentials against the GitHub REST API and confirms write access.
+- **Personal Access Token:** Secure obfuscated token input requiring `repo` scope, complete with visibility toggle and **Save & Test Connection**.
 
 ---
 
-#### B. Editor Preferences & Themes (`settings_preferences.png`)
+#### B. Appearance & Color Studio (`settings_appearance_studio.png`)
+
+<p align="center">
+  <img src="assets/settings_appearance_studio.png" alt="Appearance & Color Studio" width="75%" />
+</p>
+
+Full live aesthetic customization for every extension view and generated GitHub card:
+- **6 Curated Theme Presets:** Switch seamlessly between **Obsidian Matte (Default)**, **Warm Charcoal**, **Terminal Pine**, **Nord Slate**, **Paper Daylight**, and **Classic Midnight**.
+- **Custom UI & Metric Colors:** Independently customize UI Background, Surface, Border, Text, and Accent colors plus Total Solved, Streak, AC Accuracy, and Submissions highlight colors while preserving constant judge & division identity colors.
+- **Visual Style & SVG Motion Controls:** Toggle between static matte vectors and kinetic SVG motion, with synchronized or standalone GitHub card surfaces.
+
+---
+
+#### C. Live Stats Card & Portfolio Preview (`settings_stats_card_preview.png`)
+
+<p align="center">
+  <img src="assets/settings_stats_card_preview.png" alt="Live Stats Card & Portfolio Preview" width="75%" />
+</p>
+
+Real-time preview of your entire automated GitHub portfolio suite directly inside Settings:
+- **Complete 3-Tier Render:** Displays the live Workstation Card, Multi-Platform & Division/Category Overview Bar, and all 5 clickable Profile Cards simultaneously.
+- **1-Click Copy & Push:** Switch between Centered HTML and Markdown embed snippets or trigger an atomic GitHub commit via **🚀 Push Stats Card Now**.
+
+---
+
+#### D. Editor Preferences & Themes (`settings_preferences.png`)
 
 <p align="center">
   <img src="assets/settings_preferences.png" alt="Editor Preferences & Themes" width="75%" />
@@ -518,43 +600,40 @@ Seamless GitHub portfolio synchronization setup:
 
 Personalize your IDE workstation:
 - **Default Editor Theme:** Choose from VS Code Dark+, Dracula, One Dark Pro, GitHub Dark, Monokai, and Catppuccin Mocha.
-- **Default Language:** Set your default language preset from the 11 built-in compiler standards (**C++23**, **C++20**, **C++17**, **Python 3.13**, **Python 3.12**, **Java 21 / 17**, **Rust 1.85**, **Go 1.23**, **JavaScript**, **Kotlin 2.1**, **C# .NET 8**).
+- **Default Language:** Set your default language preset from the 12 built-in compiler standards (**C++23**, **C++20**, **C++17**, **C**, **Python 3.13**, **Python 3.12**, **Java 21 / 17**, **Rust 1.85**, **Go 1.23**, **JavaScript**, **Kotlin 2.1**, **C# .NET 8**).
 - **Editor Font Size Slider:** Granular font sizing from 12px to 24px with live updating.
-- **Vim Mode Toggle:** Enable authentic modal Vim keybindings inside the Monaco editor.
-- **Play Sound on Sync:** Audio chimes for sync successes and verdict notifications.
-- **Language Filter:** Optionally restrict automated sync to specific file extensions (e.g. `cpp, py`).
+- **Vim Mode Toggle & Sound Test:** Enable modal Vim keybindings, test sync audio chimes, and configure allowed file extension filters.
 
 ---
 
-#### C. Starter Templates & Boilerplates (`settings_starter_templates.png`)
+#### E. Starter Templates & Boilerplates (`settings_starter_templates.png`)
 
 <p align="center">
   <img src="assets/settings_starter_templates.png" alt="Starter Templates & Boilerplates" width="75%" />
 </p>
 
 Built-in competitive programming boilerplate system:
-- **Mini Template for CP (C++):** Fast I/O with `cin.tie(NULL)` and minimal `solve()` loop.
+- **Mini Template for CP (C++):** Clean & minimal fast I/O with `solve()` loop and multi-test wrapper.
 - **Standard CP Template (C++):** Full-featured template with macros, type aliases, and fast I/O.
-- **Standard Python 3 Template:** Recursion depth limit adjustment and fast sys.stdin reader.
-- **Standard Java Template:** `BufferedReader` and `StringTokenizer` for high-throughput I/O.
-- **+ Add Custom Template:** Create and persist custom boilerplate code for any language.
+- **Standard Python 3 & Java Templates:** Recursion limit setup and `BufferedReader` + `StringTokenizer` boilerplates.
+- **+ Add Custom Template:** Create and persist custom starter boilerplates for any language.
 
 ---
 
-#### D. Remote Code Execution Engine (`settings_code_execution.png`)
+#### F. Remote Code Execution Engine (`settings_code_execution.png`)
 
 <p align="center">
   <img src="assets/settings_code_execution.png" alt="Remote Code Execution Engine" width="75%" />
 </p>
 
 Configure sandbox compiler execution:
-- **Execution API:** Choose between **Paiza.IO** (Fast, Free & Accurate — Recommended) and custom compiler endpoints.
+- **Execution API:** Choose between **Paiza.IO** (Fast, Free & Accurate — Recommended), **Judge0**, **Piston**, or custom self-hosted execution endpoints.
 - **API Key:** Optional key for dedicated sandbox quotas.
 - **Default Timeout Slider:** Adjust execution timeout limits between 1 and 10 seconds.
 
 ---
 
-#### E. Contest Hub Filters & Reminders (`settings_contest_hub_filters.png`)
+#### G. Contest Hub Platform Filters (`settings_contest_hub_filters.png`)
 
 <p align="center">
   <img src="assets/settings_contest_hub_filters.png" alt="Contest Hub Filters & Reminders" width="75%" />
@@ -878,27 +957,23 @@ CodeSync Pro is built on the standard **Manifest V3** specification and fully te
 
 ## 🚀 Installation & Quick Start Guide
 
-### Option 1: 1-Click Release Package (Recommended)
+### Fresh Installation (Compiled Distribution Package)
 
-1. Download **`CodeSync Pro.zip`** from the latest [GitHub Release (v5.0.0)](https://github.com/Pri8899/CodeSync-Pro-Extension/releases/tag/v5.0.0).
-2. Unzip the file (extracts to `CodeSync Pro/`).
-3. Open your browser and navigate to:
+1. Open the latest [GitHub Release (v5.1.0)](https://github.com/Pri8899/CodeSync-Pro-Extension/releases/tag/v5.1.0) and download **`CodeSync Pro`** (`CodeSync.Pro.zip` / `CodeSync Pro.zip`).
+2. Extract the downloaded archive — it unzips cleanly into a single directory named **`CodeSync Pro`**.
+3. Open your Chromium browser's Extensions page:
    - **Brave:** `brave://extensions`
-   - **Chrome:** `chrome://extensions`
-   - **Edge:** `edge://extensions`
-4. Toggle **Developer mode** ON in the top-right corner.
-5. Click **Load unpacked** and select the extracted `CodeSync Pro` directory.
-6. Pin CodeSync Pro to your browser toolbar!
+   - **Google Chrome:** `chrome://extensions`
+   - **Microsoft Edge:** `edge://extensions`
+4. Enable **Developer mode** using the toggle in the top-right corner.
+5. Click **Load unpacked** and select the extracted **`CodeSync Pro`** folder (the folder containing `manifest.json`).
+6. Pin **CodeSync Pro** to your browser toolbar and open **Settings (⚙️)** to link GitHub and customize your colors!
 
-### Option 2: Clone from Source
+### Upgrading from v5.0.0
 
-```bash
-git clone https://github.com/Pri8899/CodeSync-Pro-Extension.git
-```
-
-1. Open `chrome://extensions` (or `brave://extensions`).
-2. Enable **Developer mode**.
-3. Click **Load unpacked** and select the cloned directory.
+1. Download and extract the **`v5.1.0`** archive into your existing **`CodeSync Pro`** directory (replacing the previous files).
+2. Visit `chrome://extensions` (or `brave://extensions`) and click the **Reload (↻)** button on CodeSync Pro.
+3. All your saved GitHub tokens, handles, themes, custom templates, and sync history remain intact.
 
 ---
 
