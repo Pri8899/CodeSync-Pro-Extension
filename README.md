@@ -197,7 +197,7 @@ CodeSync Pro bridges this entire workflow into a cohesive, high-performance work
 - **Complete Vector Portfolio Suite:** Generates, animates, and synchronizes a full interactive vector portfolio suite inside your solutions repository (`assets/` directory) via a single atomic Git commit:
   - **Dynamic Stats Card (`assets/codesync-stats.svg`):** Animated card featuring live streak flame, AC accuracy %, submissions volume, and continuous laser sweep.
   - **Platform & Category Overview Dashboard (`assets/overview.svg`):** 1000px wide animated dark dashboard displaying cumulative progress tracks across **Codeforces**, **CSES**, **Toph**, **AtCoder**, and **LeetCode**, with sub-bars for Codeforces Divisions (Div. 1–4 + Others) and CSES 6-Category classification.
-  - **5 Interactive Clickable Profile Cards:** Standalone 200×270 dark cards for Codeforces, LeetCode, AtCoder, CSES, and Toph. Pure vector logos, laser sweep beams, radial glowing halos, handles (`@Pri8899`), solution counters, and 1-click links to your live judge profiles.
+  - **5 Interactive Clickable Profile Cards:** Standalone 200×270 dark cards for Codeforces, LeetCode, AtCoder, CSES, and Toph. Pure vector logos, laser sweep beams, radial glowing halos, handles (`@coder_demo`), solution counters, and 1-click links to your live judge profiles.
   - **Structured Solved Problems Browse Index Table:** High-contrast markdown table in `README.md` cataloging your entire solution history with clickable problem names and codes pointing directly to live problemset URLs on the platform, category badges, language detection, and direct links to solution code files in your repository.
 
 ### 2. Atomic 3-Commit Git Database Trees API Architecture
@@ -411,7 +411,7 @@ Solve directly beside any problem tab in Chrome/Brave's native Side Panel:
 Transform your solutions repository (`github.com/<username>/<repo>`) into a self-updating, high-resolution vector portfolio!
 
 ```
-Pri8899/CP/
+coder_demo/cp-solutions/
 ├── README.md                          <-- Auto-generated portfolio showcase
 ├── assets/
 │   ├── codesync-stats.svg             <-- Dynamic live stats card
@@ -440,7 +440,7 @@ Pri8899/CP/
 
 #### C. 5 Interactive Clickable Profile Cards (`assets/*.svg`)
 - Distinct 200×270 dark cards for **Codeforces**, **LeetCode**, **AtCoder**, **CSES**, and **Toph**.
-- Pure vector platform logos, laser sweep beams, radial glowing halos, handles (`@Pri8899`), solution counters, and active rating/tier badges.
+- Pure vector platform logos, laser sweep beams, radial glowing halos, handles (`@coder_demo`), solution counters, and active rating/tier badges.
 - Wrapped in one-click profile links in `README.md` to navigate directly to your live profiles.
 
 #### D. Structured Solved Problems Browse Index Table
