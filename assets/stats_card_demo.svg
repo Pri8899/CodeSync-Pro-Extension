@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="495" y2="195" gradientUnits="userSpaceOnUse">
+    <linearGradient id="cs-main-bg" x1="0" y1="0" x2="495" y2="195" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#111214"/>
       <stop offset="100%" stop-color="#18191c"/>
     </linearGradient>
 
-    <linearGradient id="border-flow" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="cs-main-border-flow" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#e4e4e7">
         <animate attributeName="stop-color" values="#e4e4e7; #ffffff; #10b981; #e4e4e7" dur="6s" repeatCount="indefinite"/>
       </stop>
@@ -15,123 +15,274 @@
       </stop>
     </linearGradient>
 
-    <linearGradient id="streak-flame" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f59e0b"/>
-      <stop offset="100%" stop-color="#f97316"/>
+    <linearGradient id="cs-main-comet-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0.25"/>
     </linearGradient>
 
-    <linearGradient id="laser-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="cs-main-streak-flame" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b">
+        <animate attributeName="stop-color" values="#f59e0b; #fb923c; #f59e0b" dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#f97316">
+        <animate attributeName="stop-color" values="#f97316; #f59e0b; #f97316" dur="3s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="cs-main-laser-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.68"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-      <animate attributeName="x1" values="-150%; 150%" dur="2.4s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="-50%; 250%" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="x1" values="-140%; 160%" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-40%; 260%" dur="2.5s" repeatCount="indefinite"/>
     </linearGradient>
 
-    <clipPath id="bar-clip">
-      <rect x="24" y="118" width="447" height="7" rx="3.5"/>
+    <clipPath id="cs-main-card-clip">
+      <rect x="0.5" y="0.5" width="494" height="194" rx="10"/>
     </clipPath>
-    <clipPath id="brand-icon-clip">
+    <clipPath id="cs-main-pill-clip">
+      <rect width="94" height="22" rx="11"/>
+    </clipPath>
+    <clipPath id="cs-main-bar-clip">
+      <rect x="24" y="117" width="447" height="7" rx="3.5"/>
+    </clipPath>
+    <clipPath id="cs-main-bar-reveal">
+      <rect x="24" y="117" width="447" height="7" rx="3.5">
+        <animate attributeName="width" from="0" to="447" dur="1.15s" begin="0.1s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/>
+      </rect>
+    </clipPath>
+    <clipPath id="cs-main-brand-clip">
       <rect width="26" height="26" rx="6"/>
     </clipPath>
   </defs>
   <style>
-    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #f3f4f6; }
-    .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11px; fill: #a1a1aa; }
-    .stat-val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 700; }
-    .stat-lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 600; fill: #a1a1aa; letter-spacing: 0.5px; }
+    .cs-m-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #f3f4f6; }
+    .cs-m-subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11px; fill: #a1a1aa; }
+    .cs-m-stat-val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 700; }
+    .cs-m-stat-lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 600; fill: #a1a1aa; letter-spacing: 0.5px; }
+    @keyframes csMainRise { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    .cs-m-rise { animation: csMainRise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both; }
   </style>
 
-  <!-- Card Background & Border -->
-  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="#111214" stroke="#2c2f36" stroke-width="1.2"/>
+  <!-- Card Background & Flowing Border -->
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="url(#cs-main-bg)" stroke="url(#cs-main-border-flow)" stroke-width="1.2"/>
+  
+  <g clip-path="url(#cs-main-card-clip)">
+    <g transform="skewX(-18)">
+      <rect y="-10" width="90" height="215" fill="#ffffff" fill-opacity="0.06">
+        <animate attributeName="x" values="-140; 640; -140" dur="7.5s" keyTimes="0; 0.45; 1" calcMode="spline" keySplines="0.4 0 0.2 1; 0 0 1 1" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+  
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="none" stroke="url(#cs-main-comet-grad)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="95 1281">
+    <animate attributeName="stroke-dashoffset" values="1376; 0" dur="5.8s" repeatCount="indefinite"/>
+  </rect>
+  
+  <g stroke="#e4e4e7" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.55">
+    <path d="M 1 13 L 1 5 Q 1 1 5 1 L 13 1"><animate attributeName="opacity" values="0.3; 0.9; 0.3" dur="3.4s" repeatCount="indefinite"/></path>
+    <path d="M 482 1 L 490 1 Q 494 1 494 5 L 494 13"><animate attributeName="opacity" values="0.3; 0.9; 0.3" dur="3.4s" begin="0.85s" repeatCount="indefinite"/></path>
+    <path d="M 494 182 L 494 190 Q 494 194 490 194 L 482 194"><animate attributeName="opacity" values="0.3; 0.9; 0.3" dur="3.4s" begin="1.7s" repeatCount="indefinite"/></path>
+    <path d="M 13 194 L 5 194 Q 1 194 1 190 L 1 182"><animate attributeName="opacity" values="0.3; 0.9; 0.3" dur="3.4s" begin="2.55s" repeatCount="indefinite"/></path>
+  </g>
 
   <!-- Official Extension Logo -->
   <g transform="translate(24, 19)">
-    <image width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAQQklEQVR42tWaeXxeVZnHv+ece++75E3SrDRtQ1NKd9oKykjBUnZHVhVri4MwakdcBh0cUVBGRAVnUEERGUXHhakCon6QooCyyFJqkSpIS1K6ku5JmrxJ3v295zzzx32TJk2CHf9gnPP53M+973LPeZ5zn+X3/J6rGDWWG7jPAsTrFpzilLtEKXUaIjNQJADF6zMEIY9SO0Tkd1r03YW+TWsPl5HRAi3z4MkwaJw7W4n+MshFKG1AQIT/k6FUJKI4C+qXoty1pZ6OV4ZkHaFARfiGORcozH+jdC1iASygX8edH/skwAEGZUBcv2DfWzq4ec2QzGrokQST5p6vjL4fhUFcCMrjb2pIiNIeghXr3l5KdzwIy40CVKx51gxC70WUqgKJNP7bHBaURiSLFy4udm3ZoQEhNLcqrVMKaxViFMLQwYjr1zoYcR5lwq9l4qPu50jWMAprlTYpQnMrIMqrn/dmo9Q6hRVAC2p4wr/C64bPSmtCa1GAMQbn3BjzVsNmfiRzygi1caCVFVmiNXI5Sqmhfxy58OqwazW87dZZ8pkMMd/D9wz5bA7nHEqN3O3x5hlPRTlMSQFEUEpp5HJPwemVMKn/9wFiSICKUEoR2pDGulpaW5q59D1vp1gsce99D9C5r5v0QBaj9cRhWY2WdaLNVKAlUu90FWuYlwfiCvdX7PzYVUWEt552EgvmzqCr5yCgOKqpnj+9tJnHnvoD2pjoHqUqtw3t8NB3Iz6Ps0mHtk8DFDQQPzKhDz9GK6O1opjNc85pSzBG88q2ThYtWsjC4+bTsWUntTXVnL707yhm82itDnsKQwlrovUmHHH9l4Ue31xQurLjIeIsynhIGDJvzgxmtE0htGXS/YP0D2Ypl8u0HT2V2ce2IWEZrQ0iDhE3Ys6Rtj6Uvzj0ZCZQxHjJps+P70pqAoUElEZ7Pi4s4CWqidc0UsgXWbb0eN6wcA63f+ceROCVLVvYvn0HXQf7efLZP/KO889gMF9k995+UtUNgGBtEQA/iONceGgdZSLBlRoNK4bNS/0lBUZ8qw7Zd4SNHEpp4rVNaGUo5QYIi1mcCLt27aFzbw/dvf20tbZgtMcLm7YiKHoP9rBrbzcDg32IWAIvQTyWQsRSKuVQygzZI0prcG6MwBHOO/RZxRrmVcKnGyO8UgoRVwmBGhP4KBGs08RTtRSzaWypEG2UNoShJbTCzLYWAk9X/FGIxX26egbY392H1hrf9yITchZjAlKJesKwSKHcj1IGm89FkTJRAQbDoO6QmVWcGG/iXY9Cou95JFMJAt/D1xarY6T7Bsn3dwGC8XyMF+BciA8YT1MuWwLPkM0XSKWqMNpDa00QeCgVKSbWRhFJKfqz3cT8OPmiQClDw0lnQnIS2XVr0H6Ak5Ghe7Q/TAjYRBw1NSm00WixeHWTycSayW18CuWZit0mSKQaCcsFfD9ONtOL2CJ7u/qwYUgslmTv3oNYsfiBj+d5iBNwjuop88n37sKV8xitKBSznLigkWxvHz3Hn0WiZTrpZx/AihBTCiVDDj06ourDEzsIWmuK2RxvO3sZM6dPp2tfF1WNjQRL3wViQSLzKhXz5LN9hKUC2UwvYTGHG+xDh3ni8ThHnXsVkxYsJREPUBJSzPXhXBltNOVcH+LKIBYRQURz/1dO4Lar55M9mCabGeBs4/hi4PBFcGNyx2FPYKQTO2fxYjF++/jTnPf3Z9D+wvPYKfMobnsRKeZQQQIEklVJ8rksKIXL9uE1tpE46WKSU+egymXi886k8aSV7Lz9YhJeNTWN89i9+ddk+nfhwhLKeFCpmbRR5LN7KOW7kZKlkCswXcOblBBXUBSHksiFj8iEgpjPgf09HOjqYfqx0+lpmEV53X+hg3hUIIkQxCeRz2WgVCR19odIznoj+c1/YPevvguZAzSc2sMrLz+F7HgOJk1jZqqFE07+GH372mnfdC/iQowXJ3RlrIWY6sNjABtGJlNwQkYcFj0qyclIJDUUhUbB4EpmzecKLD1xLuW2xXRULSJ/17VIECdINSA2JN+3Hy+epHbl9ZA+QNdPv4onBS565/n0pDOkknEuvuAs9vUM8Myz6/nNo49hC3D8KatoqJ3F79ffQr7YR03VZLTzmDezn3ze8lJ6MiaRoH7fFpqNpt2pMSB8HAVGAqhKqBKIeeAddQwlqyjvaUd5MdCaeG0zrlQg9o5/xW5+lt6Hb2Plez/Il264lpkzWunu7qauvh7PHKqNduzcxb/d8BV+/MPvcexx72RW2zlseOG7eNrQnztINl+M5jZlxIH1Y4TiiCvGYKMhJfREeVecxUtU4RINDOzYRHlvB8qPDf+e7dxEcNb7sbs76H34Nm751ne5+6478HS0SFNT0yjhAbSC1T+4jTu+cydbN/2Szt3PcPy8S9jb+wqWkGRSkwgE5cVwvkddfBL1QRVWQgQ3brod4QMOhcI5h5+sQZlKzA4LeLE4aINYixckCXP9BHOWoGsb6fn+J7j+pq9y1Ufex5NPreX0s5Zz8bsvZPFxc9m241WMNhzT1srT6zbw6BNr+fP6h/jwBy8lPdDPZ67+FFNOX8DMKW9hx7511NW3YDT0pdNRJAzzJPwqvLBAMlbNYL4XrfSIfDBOJpYKDlFAvLaZQv8+EIdIhPfRBjfYS+2lXyT93CO8KdXP2rW/wTnH2rW/Z9k5l4DnQ6k0Gh77AbHA54V1a5h17EyM0Zxy1gW0vzTAkuOW8/DzN5OI1SJYrLXD8Kcu2UI6342nPUq2gBqu4zTjFjEKwIWgFCIWF5ZBGTwviLBQWMI0TcdMaqHcvo5PXfOJqGzUmgcffhychTCMBFd6OExiLaVslp/+/AGM0YgI1119FX3pdgiF2qop5MsDOCd4XgzfTyAorFi0UhTD3LDwE5iQGl0ueD4uLJJMNaC9GFopxJXJDHajwiJ993+DlqOncMaykwHI53Lc87MHMYHPFaveQ011im07OlEKjmk7moHBDN++czWr713DNZ+8Es/zeOBXvyXmV1MuZ2hreANbDmSw4kjGa3HO4Rmfsi3iGZ/QlcYN997YErFiSCpCg6VSjpjxKBYLERJ0Fi9WRWZwgHmLW6mpqQGgHIb0HOzl5huv4ZwzlxIEAbNnHQvA1q3byRfyTG2ZzH/c8p+E5TJBEPDu5W/jqd92srjlIsKmDPvSHfTm9kQchDictSilIqpKZFyWQ79WuasgggkD3RTzA5TKeSiVqH7bx6m74k7EBMMwu6qqioa6Wk495c3cfd8afrj6PorFEsViibt+8nNW3/NLlp58Ik2NdSSrqghDy+lLT6XtOMemnY+zuetx9vd34OmAbK6HQnGQQjkTeafIhASANyEnKVIJXRBPJDDGkOnvIz51Drp5BpNq61i/3/DDH9zFP77vMowxfPkL1/Dp625k9fdvp6XlqOHpvvC5q+nq6ua9H/gY137yoxW44hDRBCbJ/Rtvpqa+jlhQixMbVWqjChlXIU7Gmrs3YXHuQpSJoY2JbhZBeQGlnk4Gf/FFkgvORLY+Sfv2eYgI6597nhMWz6f+Xz7Ebd+6E98PcKJRCjRCsVTg/ZevZMW7LsI5RxD4OOvYvHUbM5tPIK/6yJf2YJSH5ydwroy1ZZSKQnsUOeXIfEBVFBDnURgcxFUA+VAtW9y/ndqTVmKDFJetfAcAra3TuObaz/PPH1nFFf90OScsOZe+AwdBhKZpk9m26Wmqq6uxFbt2Imx8uYP2zdtZuegzPL7jrijKKYWz5cjm0ThxWFsetesysQ+oCqumEGcZ7O9l1YevIJWqPuTcJkDbMrFyHtt0HDfe9DWUUkyd0sJ1n72aG278Ghev+ABHHdXIeReewVvPP4P6+hq2bts5LLy1Dq0Ut9zxber8o1FGGCinCUwsChRiIxJMaUqlDFZCtNbjxks9vgsoCr19fPvr13PjP7SQtL2gfLTWxFP16FiS/U+vZuapl3D3zx7ikUefAGD2rJn8+oF7uP3rNzGppmqYuahNVaG1xhhDqVTG9z1+9+Sz/OgHP+bsOSt4btdDaG1IBg2IaARF2UbA2TpQaEqhQ1BE1jQhnI6KmVw6zZdvvg5rhRWXXsn15zVx5b05rIpTzPTgRAjT+yl0/pnWsz/OinddyqOPP8SbTliEiLBl607qJtUSj8ej2sI0sOGPL7Jo4Xzi8RgvbdzMBStWcNL0leTKA2zr20DMVFMkzeJ5rdRNqmFgMEdVIgClKZcdQWDIFwrEgoC1z7cPKzEKSmityQ1mOO20JXxk1Xu4bNVVXPT2C6mJWV7dtY9Hn3mBWOBXbFUTFjLMvuB6BvZsIf3ij/jW7V/nsktXANC5axciCt8zpPvTzJ87F5Ti7nt/waorr2RO6kwWTT2Vn2z6dzzjUSo5pk9rYs4xk9n+6gFapzZTP6mK/oEMzY0NlMOQwcEMKMMT6zYS2igvjKBVpFJyKrCWC88/i45te9i5YxcLmwZ5/pVe0gM5tBpRehqPns2/Y8rCc0lNXcL3vvElHvnNr1BK0zqtFc+HG266la6uPnbv3cMHPvoxvvnNuzi17XKmNyzgZx23Ag4tCrQiDB01qSSTm+upqkpwsG8QEUUYlonH41gRDvT00dM7gHUSJbnDwZzWmtzAAEtOfjOf/tB5dD78WdK5GJ97wJCsCoaTijJ+VM86R1jMMHXRO5k8Yxm7O55hz+bHUPTS2ryQJNPo2P8Icd3A7OY3snjaW+hMb+Tpzp/jaQ/PxFGejy1lcU6hjcYYjbMOrSG0Dt/TWCtoo7HW4RzDeWFcclcbTW4gz9RGw/zWgEdfFmK+BglBRZMnapoJC/3YchGlDaV8P7FUE23zLmKgdxveYJoVJ99BLrufzu5niekE3ZntvLj3CXrzu0kEtThrCVKNVDVMo3fnHzGej3MOrSPeyImrRMTIkYWInxoxCipWP7cdpedGDY7hsj8ia0PBliARBz+WIiwXhpNLhE1GkLza4GyZsJhF+wGxoJrjWy+kqWo6j3XcTr6coWxz+F4SX8dw4hgq0St0PyKCMQHxoIpcoW8UiSyjeVpBaYVzHcYkGhcorU8EcUqhh3KBIHgaAj9axroQP6iK+n+V+4cnH8rUSuP5SbTxCG2JnQc3sDu9kWKYx2iPwEuilMEJ+F4MJ1EHZ9gctEc8Vk2h2F8hENWoFKWGS17lUFqLyH1jWkyjYcWIszhQephuHNuGGIceVhrnQrQ69LuMbIiMhC5olNIobGQ6E9LqutJiUlGLKextX4+4NShPC4SMae3pSu8pOjtxFbg78rGqCdm9qARUE3EKo74RsTgZsnd1GLU+9F8XKqU14taEve3ro9k9e5U4lwFjBGXHNhbUCEZYj5pY/kIPfKI+J4ddj1VIjdqoymHBGHEug2evqnQpluti15bt4uSSCm41Ubj5WxsSVvh3J04uKXZt2Q7LtYGXBZZ5trChwyTr/6TQ56JMsmKn9kj6PK/DqwYa5WlE+gW7otS3+cHoVYNf2wpx86qDZZ7Nb+gwVQ2/UMJUYDZKm9fwptfjZY+o4Ry9uHG/KLeydHDzunFe9vj/+7rN/wAvwvUHd9o5bwAAAABJRU5ErkJggg==" clip-path="url(#brand-icon-clip)"/>
-    <rect width="26" height="26" rx="6" fill="none" stroke="#2c2f36" stroke-width="0.8"/>
+    <image width="26" height="26" href="data:image/png;base64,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" clip-path="url(#cs-main-brand-clip)"/>
+    <rect width="26" height="26" rx="6" fill="none" stroke="#e4e4e7" stroke-opacity="0.35" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.25; 0.75; 0.25" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
   <!-- Header Text -->
-  <g>
-    <text x="58" y="32" class="title">CodeSync Pro <tspan font-weight="400" fill="#a1a1aa">Workstation</tspan></text>
-    <text x="58" y="46" class="subtitle">@coder_demo • Competitive Programming Portfolio</text>
+  <g class="cs-m-rise">
+    <text x="58" y="32" class="cs-m-title">CodeSync Pro <tspan font-weight="400" fill="#a1a1aa">Workstation</tspan></text>
+    <text x="58" y="46" class="cs-m-subtitle">@coder_demo • Competitive Programming Portfolio</text>
   </g>
 
   <!-- Live Status Badge -->
   <g transform="translate(377, 21)">
     <rect width="94" height="22" rx="11" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
-    <circle cx="11" cy="11" r="3.5" fill="#10b981"/>
     
+    <g clip-path="url(#cs-main-pill-clip)">
+      <rect y="0" width="32" height="22" fill="#ffffff" fill-opacity="0.16" transform="skewX(-20)">
+        <animate attributeName="x" values="-40; 130; 130" dur="4.2s" keyTimes="0; 0.35; 1" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <circle cx="11" cy="11" r="3.4" fill="#10b981"><animate attributeName="r" values="3.0; 3.8; 3.0" dur="2.2s" repeatCount="indefinite"/></circle>
+    
+    <circle cx="11" cy="11" r="3.4" fill="none" stroke="#10b981" stroke-width="1.5" opacity="0.85">
+      <animate attributeName="r" values="3.4; 10.5" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85; 0" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-width" values="1.6; 0.2" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="11" cy="11" r="3.4" fill="none" stroke="#10b981" stroke-width="1.5" opacity="0.85">
+      <animate attributeName="r" values="3.4; 10.5" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85; 0" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-width" values="1.6; 0.2" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+    </circle>
     <text x="20" y="14.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#10b981" letter-spacing="0.4px">AUTO-SYNC</text>
   </g>
 
-  <!-- Separator -->
-  <line x1="24" y1="58" x2="471" y2="58" stroke="#2c2f36" stroke-width="1" stroke-opacity="0.65"/>
+  <!-- Animated Divider -->
+  
+  <line x1="24" y1="58" x2="471" y2="58" stroke="#2c2f36" stroke-width="1" stroke-opacity="0.65">
+    <animate attributeName="x1" from="247" to="24" dur="0.7s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/>
+    <animate attributeName="x2" from="247" to="471" dur="0.7s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/>
+  </line>
+  <circle cy="58" r="1.8" fill="#e4e4e7" opacity="0.85">
+    <animate attributeName="cx" values="24; 471" dur="4.4s" keyTimes="0; 1" calcMode="spline" keySplines="0.45 0 0.55 1" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0; 0.9; 0.9; 0" keyTimes="0; 0.1; 0.9; 1" dur="4.4s" repeatCount="indefinite"/>
+  </circle>
 
   <!-- 4 Primary Stat Columns -->
-  <g transform="translate(24, 68)">
-    <g>
-      <text x="0" y="20" class="stat-val" font-size="22" fill="#f3f4f6">128</text>
-      <text x="0" y="34" class="stat-lbl">TOTAL SOLVED</text>
+  <g transform="translate(24, 67)">
+    
+    <g transform="translate(0, 0)">
+      <g class="cs-m-rise" style="animation-delay:0.02s">
+        <text x="0" y="20" class="cs-m-stat-val" font-size="22" fill="#f3f4f6">328</text>
+        <text x="0" y="34" class="cs-m-stat-lbl">TOTAL SOLVED</text>
+        <rect x="0" y="38.5" width="28" height="2" rx="1" fill="#f3f4f6" fill-opacity="0.8"><animate attributeName="width" from="0" to="28" dur="0.75s" begin="0.02s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+        <circle cx="33" cy="39.5" r="1.5" fill="#f3f4f6" opacity="0.85"><animate attributeName="opacity" values="0.35; 1; 0.35" dur="2.4s" begin="0.00s" repeatCount="indefinite"/></circle>
+      </g>
     </g>
-    <g>
-      <text x="120" y="20" class="stat-val" font-size="22" fill="#f59e0b">14<tspan font-size="13" font-weight="500" fill="#a1a1aa"> days</tspan></text>
-      <text x="120" y="34" class="stat-lbl">CURRENT STREAK</text>
+    <g transform="translate(120, 0)">
+      <g class="cs-m-rise" style="animation-delay:0.09s">
+        <text x="0" y="20" class="cs-m-stat-val" font-size="22" fill="url(#cs-main-streak-flame)">13<tspan font-size="13" font-weight="500" fill="#a1a1aa"> days</tspan></text>
+        <text x="0" y="34" class="cs-m-stat-lbl">CURRENT STREAK</text>
+        <rect x="0" y="38.5" width="28" height="2" rx="1" fill="#f59e0b" fill-opacity="0.8"><animate attributeName="width" from="0" to="28" dur="0.75s" begin="0.09s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+        <circle cx="33" cy="39.5" r="1.5" fill="#f59e0b" opacity="0.85"><animate attributeName="opacity" values="0.35; 1; 0.35" dur="2.4s" begin="0.35s" repeatCount="indefinite"/></circle>
+      </g>
     </g>
-    <g>
-      <text x="245" y="20" class="stat-val" font-size="22" fill="#10b981">69.5%</text>
-      <text x="245" y="34" class="stat-lbl">AC ACCURACY</text>
+    <g transform="translate(245, 0)">
+      <g class="cs-m-rise" style="animation-delay:0.16s">
+        <text x="0" y="20" class="cs-m-stat-val" font-size="22" fill="#10b981">58.8%</text>
+        <text x="0" y="34" class="cs-m-stat-lbl">AC ACCURACY</text>
+        <rect x="0" y="38.5" width="28" height="2" rx="1" fill="#10b981" fill-opacity="0.8"><animate attributeName="width" from="0" to="28" dur="0.75s" begin="0.16s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+        <circle cx="33" cy="39.5" r="1.5" fill="#10b981" opacity="0.85"><animate attributeName="opacity" values="0.35; 1; 0.35" dur="2.4s" begin="0.70s" repeatCount="indefinite"/></circle>
+      </g>
     </g>
-    <g>
-      <text x="360" y="20" class="stat-val" font-size="22" fill="#d4d4d8">187</text>
-      <text x="360" y="34" class="stat-lbl">SUBMISSIONS</text>
+    <g transform="translate(360, 0)">
+      <g class="cs-m-rise" style="animation-delay:0.23s">
+        <text x="0" y="20" class="cs-m-stat-val" font-size="22" fill="#d4d4d8">571</text>
+        <text x="0" y="34" class="cs-m-stat-lbl">SUBMISSIONS</text>
+        <rect x="0" y="38.5" width="28" height="2" rx="1" fill="#d4d4d8" fill-opacity="0.8"><animate attributeName="width" from="0" to="28" dur="0.75s" begin="0.23s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+        <circle cx="33" cy="39.5" r="1.5" fill="#d4d4d8" opacity="0.85"><animate attributeName="opacity" values="0.35; 1; 0.35" dur="2.4s" begin="1.05s" repeatCount="indefinite"/></circle>
+      </g>
     </g>
   </g>
 
   <!-- Segmented Progress Bar -->
   <g>
-    <rect x="24" y="118" width="447" height="7" rx="3.5" fill="#252629"/>
-    <g clip-path="url(#bar-clip)">
-      <rect x="24" y="118" width="293.34375" height="7" fill="#3b82f6"/><rect x="317.34375" y="118" width="76.828125" height="7" fill="#f59e0b"/><rect x="394.171875" y="118" width="24.4453125" height="7" fill="#e2e8f0"/><rect x="418.6171875" y="118" width="41.90625" height="7" fill="#10b981"/><rect x="460.5234375" y="118" width="10.4765625" height="7" fill="#f43f5e"/>
+    <rect x="24" y="117" width="447" height="7" rx="3.5" fill="#252629"/>
+    <g clip-path="url(#cs-main-bar-clip)">
+      <g clip-path="url(#cs-main-bar-reveal)">
+        <rect x="24" y="117" width="201.6951219512195" height="7" fill="#3b82f6"/><rect x="225.6951219512195" y="117" width="114.47560975609757" height="7" fill="#f59e0b"/><rect x="340.1707317073171" y="117" width="57.237804878048784" height="7" fill="#e2e8f0"/><rect x="397.4085365853659" y="117" width="49.0609756097561" height="7" fill="#10b981"/><rect x="446.469512195122" y="117" width="24.53048780487805" height="7" fill="#f43f5e"/>
+      </g>
       
+      <rect x="24" y="117" width="447" height="7" fill="url(#cs-main-laser-sweep)"/>
+      <rect y="117" width="84" height="7" fill="#ffffff" fill-opacity="0.52">
+        <animate attributeName="x" values="-66; 481" dur="2.6s" keyTimes="0; 1" calcMode="spline" keySplines="0.4 0 0.2 1" repeatCount="indefinite"/>
+      </rect>
     </g>
   </g>
 
   <!-- Platform Solved Pills -->
   
-    <g transform="translate(24, 137)">
-      <rect width="83" height="26" rx="6" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
-      <circle cx="12" cy="13" r="3.5" fill="#3b82f6"></circle>
-      <text x="21" y="17" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a1a1aa">CF</text>
-      <text x="74" y="17" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f4f6">84</text>
+    <g transform="translate(24, 136)">
+      <g class="cs-m-rise" style="animation-delay:0.14s">
+        <rect width="83" height="27" rx="6" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
+        <rect x="7" y="23.5" width="69" height="1.5" rx="0.75" fill="#252629"/>
+        <rect x="7" y="23.5" width="31" height="1.5" rx="0.75" fill="#3b82f6" fill-opacity="0.85">
+      <animate attributeName="width" from="0" to="31" dur="0.9s" begin="0.14s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+        
+      <circle cx="12" cy="12.5" r="3.4" fill="none" stroke="#3b82f6" stroke-width="1.2" opacity="0.6">
+        <animate attributeName="r" values="3.4; 7.2" dur="2.10s" begin="0.00s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65; 0" dur="2.10s" begin="0.00s" repeatCount="indefinite"/>
+      </circle>
+        <circle cx="12" cy="12.5" r="3.5" fill="#3b82f6">
+      <animate attributeName="r" values="3.0; 4.1; 3.0" dur="2.10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.78; 1; 0.78" dur="2.10s" repeatCount="indefinite"/></circle>
+        <text x="21" y="16.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a1a1aa">CF</text>
+        <text x="74" y="16.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f4f6">148</text>
+      </g>
     </g>
-    <g transform="translate(115, 137)">
-      <rect width="83" height="26" rx="6" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
-      <circle cx="12" cy="13" r="3.5" fill="#f59e0b"></circle>
-      <text x="21" y="17" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a1a1aa">LC</text>
-      <text x="74" y="17" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f4f6">22</text>
+    <g transform="translate(115, 136)">
+      <g class="cs-m-rise" style="animation-delay:0.20s">
+        <rect width="83" height="27" rx="6" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
+        <rect x="7" y="23.5" width="69" height="1.5" rx="0.75" fill="#252629"/>
+        <rect x="7" y="23.5" width="18" height="1.5" rx="0.75" fill="#f59e0b" fill-opacity="0.85">
+      <animate attributeName="width" from="0" to="18" dur="0.9s" begin="0.20s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+        
+      <circle cx="12" cy="12.5" r="3.4" fill="none" stroke="#f59e0b" stroke-width="1.2" opacity="0.6">
+        <animate attributeName="r" values="3.4; 7.2" dur="2.38s" begin="0.30s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65; 0" dur="2.38s" begin="0.30s" repeatCount="indefinite"/>
+      </circle>
+        <circle cx="12" cy="12.5" r="3.5" fill="#f59e0b">
+      <animate attributeName="r" values="3.0; 4.1; 3.0" dur="2.38s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.78; 1; 0.78" dur="2.38s" repeatCount="indefinite"/></circle>
+        <text x="21" y="16.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a1a1aa">LC</text>
+        <text x="74" y="16.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f4f6">84</text>
+      </g>
     </g>
-    <g transform="translate(206, 137)">
-      <rect width="83" height="26" rx="6" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
-      <circle cx="12" cy="13" r="3.5" fill="#e2e8f0"></circle>
-      <text x="21" y="17" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a1a1aa">AC</text>
-      <text x="74" y="17" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f4f6">7</text>
+    <g transform="translate(206, 136)">
+      <g class="cs-m-rise" style="animation-delay:0.26s">
+        <rect width="83" height="27" rx="6" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
+        <rect x="7" y="23.5" width="69" height="1.5" rx="0.75" fill="#252629"/>
+        <rect x="7" y="23.5" width="9" height="1.5" rx="0.75" fill="#e2e8f0" fill-opacity="0.85">
+      <animate attributeName="width" from="0" to="9" dur="0.9s" begin="0.26s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+        
+      <circle cx="12" cy="12.5" r="3.4" fill="none" stroke="#e2e8f0" stroke-width="1.2" opacity="0.6">
+        <animate attributeName="r" values="3.4; 7.2" dur="2.66s" begin="0.60s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65; 0" dur="2.66s" begin="0.60s" repeatCount="indefinite"/>
+      </circle>
+        <circle cx="12" cy="12.5" r="3.5" fill="#e2e8f0">
+      <animate attributeName="r" values="3.0; 4.1; 3.0" dur="2.66s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.78; 1; 0.78" dur="2.66s" repeatCount="indefinite"/></circle>
+        <text x="21" y="16.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a1a1aa">AC</text>
+        <text x="74" y="16.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f4f6">42</text>
+      </g>
     </g>
-    <g transform="translate(297, 137)">
-      <rect width="83" height="26" rx="6" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
-      <circle cx="12" cy="13" r="3.5" fill="#10b981"></circle>
-      <text x="21" y="17" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a1a1aa">CSES</text>
-      <text x="74" y="17" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f4f6">12</text>
+    <g transform="translate(297, 136)">
+      <g class="cs-m-rise" style="animation-delay:0.32s">
+        <rect width="83" height="27" rx="6" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
+        <rect x="7" y="23.5" width="69" height="1.5" rx="0.75" fill="#252629"/>
+        <rect x="7" y="23.5" width="8" height="1.5" rx="0.75" fill="#10b981" fill-opacity="0.85">
+      <animate attributeName="width" from="0" to="8" dur="0.9s" begin="0.32s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+        
+      <circle cx="12" cy="12.5" r="3.4" fill="none" stroke="#10b981" stroke-width="1.2" opacity="0.6">
+        <animate attributeName="r" values="3.4; 7.2" dur="2.94s" begin="0.90s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65; 0" dur="2.94s" begin="0.90s" repeatCount="indefinite"/>
+      </circle>
+        <circle cx="12" cy="12.5" r="3.5" fill="#10b981">
+      <animate attributeName="r" values="3.0; 4.1; 3.0" dur="2.94s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.78; 1; 0.78" dur="2.94s" repeatCount="indefinite"/></circle>
+        <text x="21" y="16.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a1a1aa">CSES</text>
+        <text x="74" y="16.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f4f6">36</text>
+      </g>
     </g>
-    <g transform="translate(388, 137)">
-      <rect width="83" height="26" rx="6" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
-      <circle cx="12" cy="13" r="3.5" fill="#f43f5e"></circle>
-      <text x="21" y="17" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a1a1aa">Toph</text>
-      <text x="74" y="17" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f4f6">3</text>
+    <g transform="translate(388, 136)">
+      <g class="cs-m-rise" style="animation-delay:0.38s">
+        <rect width="83" height="27" rx="6" fill="#18191c" stroke="#2c2f36" stroke-width="1"/>
+        <rect x="7" y="23.5" width="69" height="1.5" rx="0.75" fill="#252629"/>
+        <rect x="7" y="23.5" width="8" height="1.5" rx="0.75" fill="#f43f5e" fill-opacity="0.85">
+      <animate attributeName="width" from="0" to="8" dur="0.9s" begin="0.38s" fill="freeze" keyTimes="0; 1" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+        
+      <circle cx="12" cy="12.5" r="3.4" fill="none" stroke="#f43f5e" stroke-width="1.2" opacity="0.6">
+        <animate attributeName="r" values="3.4; 7.2" dur="3.22s" begin="1.20s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65; 0" dur="3.22s" begin="1.20s" repeatCount="indefinite"/>
+      </circle>
+        <circle cx="12" cy="12.5" r="3.5" fill="#f43f5e">
+      <animate attributeName="r" values="3.0; 4.1; 3.0" dur="3.22s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.78; 1; 0.78" dur="3.22s" repeatCount="indefinite"/></circle>
+        <text x="21" y="16.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a1a1aa">Toph</text>
+        <text x="74" y="16.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f4f6">18</text>
+      </g>
     </g>
 
   <!-- Footer -->
-  <text x="24" y="181" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#a1a1aa">Auto-generated by CodeSync Pro</text>
-  <text x="471" y="181" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#a1a1aa">Last Synced: Dec 5, 2026</text>
-  <!-- sync-ts:2026-12-05T09:17:57.885Z -->
+  <text x="24" y="182" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#a1a1aa">Auto-generated by CodeSync Pro</text>
+  <text x="471" y="182" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#a1a1aa">Last Synced: Dec 7, 2026</text>
+  <!-- sync-ts:2026-12-07T04:20:25.967Z -->
 </svg>

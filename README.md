@@ -576,7 +576,7 @@ Seamless GitHub portfolio synchronization setup:
 Full live aesthetic customization for every extension view and generated GitHub card:
 - **6 Curated Theme Presets:** Switch seamlessly between **Obsidian Matte (Default)**, **Warm Charcoal**, **Terminal Pine**, **Nord Slate**, **Paper Daylight**, and **Classic Midnight**.
 - **Custom UI & Metric Colors:** Independently customize UI Background, Surface, Border, Text, and Accent colors plus Total Solved, Streak, AC Accuracy, and Submissions highlight colors while preserving constant judge & division identity colors.
-- **Visual Style & SVG Motion Controls:** Toggle between static matte vectors and kinetic SVG motion, with synchronized or standalone GitHub card surfaces.
+- **Visual Style & Stats Motion Controls:** Defaults to the **Pro Kinetic Suite** (full SMIL + CSS motion across all GitHub SVGs and popup analytics), with **Subtle Pulse / Sweep** and **Reduced Motion (Static Vectors)** modes available plus synchronized or standalone GitHub card surfaces.
 
 ---
 
@@ -829,10 +829,11 @@ All 8 files land in the repository in **exactly 1 atomic commit**, enforcing str
 
 The portfolio suite is rendered entirely as pure client-side SVG vectors:
 - **Zero Third-Party Dependency:** Completely independent of third-party rendering services or cloud proxies.
-- **Continuous SMIL Animations:** Smooth, GPU-accelerated SVG animations:
-  - Top laser sweep accents utilizing `<linearGradient>` with animated `x1`/`x2` phases.
-  - Glowing radial backdrops using `<radialGradient>` opacity pulsing.
-  - Breathing status dots using `<circle>` radius and opacity oscillations.
+- **Pro Kinetic SMIL + CSS Animations (Active by Default):** GPU-composited vector motion enabled out of the box across every card tier (with Subtle and Reduced Motion presets available):
+  - Perimeter stroke-dashoffset light comets, glowing gradient border flows, corner reticles, and diagonal glass sheens.
+  - Dual-ring radar sonar beacons on `AUTO-SYNC` indicators, center-out kinetic dividers, and animated KPI underline gauges.
+  - Spring-eased platform progress bars, leading white spark caps, continuous highlight sweeps, and dual counter-rotating orbital rings on every Platform Profile Card.
+- **Interactive Dashboard Motion:** Staggered streak bubble entrances with live day sonar halo, sequential radial donut sweep, smooth 30-day curve draw-in with live endpoint beacons, interactive hover crosshair, and eased count-up telemetry.
 - **Pure Vector Monograms:** Codeforces 3-bar insignia, CSES code brackets, LeetCode orange geometry, AtCoder apex monogram, and Toph rose styling rendered in SVG geometry without raster pixelation.
 
 ---
